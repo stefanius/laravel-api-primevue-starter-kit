@@ -12,7 +12,8 @@
         "preview": "vite preview",
         "build-only": "vite build",
         "type-check": "vue-tsc --build",
-        "lint": "eslint . --fix"
+        "lint": "eslint . --fix",
+        "test": "npm run build && rm -rf ./public/* && cp -r ./dist/* ./public/"
     },
     "dependencies": {
         "@primeuix/themes": "^2.0.0",
