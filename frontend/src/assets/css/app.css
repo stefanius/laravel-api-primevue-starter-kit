@@ -1,0 +1,21 @@
+html {
+    /* font size will determine the component/utility scaling */
+    font-size: 14px;
+    line-height: 1.15;
+}
+
+body {
+    margin: 0 !important;
+    padding: 0 !important;
+}
+
+#nprogress .bar {
+    background: var(--p-primary-500) !important;
+    z-index: 9999999 !important;
+}
+
+.lucide {
+    width: 16px;
+    height: 16px;
+    flex-shrink: 0;
+}
